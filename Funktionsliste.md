@@ -7,3 +7,5 @@
 [Ekstern Adgang Mobilenhed](EksternAdgangMobil)
 
 [Kalendar Oprette](KalenderOprette)
+
+[Telefon Konsultation Book](TelefonKonsultationBook)
