@@ -1,0 +1,3 @@
+For at se hvilke patienter der er booket på en MDT opretter jeg en kalender som vist herunder (eksemplet er en kardiogenetisk konference jeg går til) - tip hermed videregivet, men er interesseret i at høre det hvis andre kan en mere direkte måde?<br/>
+Samme metode som vist kan bruges til at lave en kalendervisning af hvad f.eks uddannelseslæger laver på givne tidspunkter eller hvem der er i hvilke amb rum såfremt ptt bookes på specifikke rum - så skal man bare i step 3 fremsøge de læger/rum/sygeplejersker whatever man ønsker samlet på en kalenderen.<br/>
+![](https://scontent-arn2-1.xx.fbcdn.net/v/t1.0-9/20953474_10212801605769061_2759006945687905831_n.jpg?oh=79e283a38454650ac1b1282e0d2e5384&oe=5A455053)
