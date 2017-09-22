@@ -1,0 +1,5 @@
+Welcome to the Sundhedsplatformen wiki!
+
+[Ambulatorier](Ambulatorier)
+
+[Sengeafdeling](Sengeafdeling)
