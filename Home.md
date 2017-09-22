@@ -5,3 +5,5 @@ Welcome to the Sundhedsplatformen wiki!
 [Sengeafdeling](Sengeafdeling)
 
 [Funktionsliste](Funktionsliste)
+
+[Smart Phrases](SmartPhrases)
