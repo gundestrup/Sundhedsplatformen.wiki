@@ -8,4 +8,6 @@ Du skal finde "basename" når du skal vise blodprøve resultater automatisk i di
 @RESUSIDST[BASENAME:1@ - viser seneste værdi<br/>
 iflg. vejl, burde du kunne bruge common name, component name osv, vt NPU koder, men intet virker!<br/>
 <br/>
-
+# Mikrobiologi
+@mikro[xxxxxx]@	samt	@SENESTEPROC(10011)@<br/>
+Du skal anvende "Order ID i Epic" for korrekte kode
