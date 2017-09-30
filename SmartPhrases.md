@@ -1,4 +1,14 @@
-Vigtigt at vide m. SmartPhrases<br/>
+# SmartPhrase konvention
+Det er vigtigt at du anvender en systematisk navngivning til dine smartphrases, da det ellers kan give problemer for andre hvis begynder at dele smartphrases<br/>
+## Navnet
+Du vil have en smartprase som hedder "footer" da du vil bruge den når du underskriver dit notat<br>
+Den skal så hedde "lungesygdbfhfooter (lungesygd-dit speciale)bfh(dit hospital)footer(navnet)<br/>
+Du kan så oprette et alias for din smartphrase som du så kalder "footer"<br/>
+## Beskrivelse
+SP laver en automatisk håbløs beskrivelse af din smartphrase<br/>
+Jeg vil anbefale at du rettet den så den bliver kort og præcis<br/>
+Du skal også skrive hvilke andre smartphrases som den er "anhængig af", se længere nede for en forklaring af dette.
+# Vigtigt at vide m. SmartPhrases<br/>
 Du kan hente alle data fra dagens eller seneste værdi fra alle ordinations ark ved at bruge.<br/>
 @VURSKEMAER(1066)@ - Dette viser seneste værdi for variable 1066<br/>
 @VURSKEMAERDATO(11)@ - Dette viser dagens værdi for variable 11<br/>
@@ -11,3 +21,10 @@ iflg. vejl, burde du kunne bruge common name, component name osv, vt NPU koder, 
 # Mikrobiologi
 @mikro[xxxxxx]@	samt	@SENESTEPROC(10011)@<br/>
 Du skal anvende "Order ID i Epic" for korrekte kode
+<br/>
+# Indhente andre smartphrases?
+Du kan lave smart phrase "bidder" af information du bruger ofte, eller flere steder.<br/>
+Det kan fx være hvordan du underskriver dit notat fx<br/>
+## Oprette bidden
+Du laver en smartphrase kaldet footer fx inden for lungemedicin på BFH (Bispebjerg Frederiksberg Hospital) dvs
+"lungesygdbfhfooter"<br/>
