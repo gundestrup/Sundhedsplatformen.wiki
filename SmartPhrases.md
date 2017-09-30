@@ -28,3 +28,14 @@ Det kan fx være hvordan du underskriver dit notat fx<br/>
 ## Oprette bidden
 Du laver en smartphrase kaldet footer fx inden for lungemedicin på BFH (Bispebjerg Frederiksberg Hospital) dvs
 "lungesygdbfhfooter"<br/>
+Du skriver den tekst / kode som genbruges andre steder i smartphrasen<br/>
+Du går en til den Smartphrase hvor "bidden" skal indsættes<br/>
+skriver så @lungesygdbfhfooter@<br/>
+Gemmer SmartPhrasen, men husker at opdatere beskrivelse af din SmartPhrase er afhængi af "lungesygdbfhfooter".<br/>
+## Hvorfor oprette bidder?
+Hvis I bestemmer jer for at fx jeres måde at underskrive notater på skal ændres<br/>
+Behøver du kun at rette det i "lungesygdbfhfooter", så slår alle rettelsen igennem andre steder.
+# Hvorfor skal jeg lave det på den måde?
+Da du eller på ingen må kan finde en fejl, når du deler smartphrases med andre.<br/>
+Da du skal dele smartphrasen samt alle de "bidder" din smartphrase er afhængig af<br/>
+Hvis du ikke laver fx navner som beskrevet over for kan du resikere at andre har lavet ligende Smartphrases med samme navn, så kan I IKKE dele smartphrases
