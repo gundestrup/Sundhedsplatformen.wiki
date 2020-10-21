@@ -21,6 +21,7 @@ https://github.com/gundestrup/Sundhedsplatformen/wiki/Vurderingsskema-Data
 
 # ParaKlinik
 Se også mere her Blodprøver (Resultat gennemgang)
+https://github.com/gundestrup/Sundhedsplatformen/wiki/Blodpr%C3%B8ver
 
 Du skal finde "basename" når du skal vise blodprøve resultater automatisk i din journal fx <br/>
 @RESUSIDST[BASENAME:1@ - viser seneste værdi<br/>
