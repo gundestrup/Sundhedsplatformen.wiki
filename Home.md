@@ -7,3 +7,4 @@ Welcome to the Sundhedsplatformen wiki!
 [Funktionsliste](Funktionsliste)
 
 [Smart Phrases](SmartPhrases)
+> [Smart Link](SmartLink)
